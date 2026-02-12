@@ -1,0 +1,21 @@
+name: census-block-ds-workflow
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - pandas
+  - geopandas
+  - pyarrow
+  - requests
+  - matplotlib
+  - shapely
+  - pyproj
+  - fiona
+  - rasterio
+  - rioxarray
+  - xarray
+  - pip
+  - pip:
+      - census
+      - us
