@@ -27,6 +27,6 @@ jupyter lab
 
 ## Deactivate environment
 ```bash
-conda deactivate census-block-ds-workflow
+conda deactivate
 ```
 
